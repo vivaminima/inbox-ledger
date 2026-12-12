@@ -170,6 +170,7 @@ MIT licence. See CHANGELOG.md for what changed.
 ## More from Vivaminima
 
 - **Inbox Ledger Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/inbox-ledger-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/inbox-ledger-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/inbox-ledger.png" width="480" alt="Inbox Ledger Pro"></a>
 
